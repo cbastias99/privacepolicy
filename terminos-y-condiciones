@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Términos de servicio — Siteswap 3D</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1f2937; }
+    h1, h2 { color: #111827; }
+  </style>
+</head>
+<body>
+  <h1>Términos de servicio</h1>
+  <p><strong>Última actualización:</strong> 1 de enero de 2027</p>
+  <p>Estos Términos de servicio (en adelante, los «Términos») regulan el acceso y uso de la aplicación de simulación y visualización 3D de malabares <strong>Siteswap 3D</strong> (en adelante, la «Aplicación»), así como de su versión web alojada en <strong>GitHub Pages</strong>. Al utilizar la Aplicación, aceptas estos Términos.</p>
+
+  <h2>1. Responsable y contacto</h2>
+  <p>La Aplicación es operada por su desarrollador. Para consultas, soporte o reclamos, puedes escribir a <a href="mailto:tu-correo@ejemplo.com">tu-correo@ejemplo.com</a> o usar el canal indicado en el repositorio o ficha de la tienda.</p>
+
+  <h2>2. Alcance del servicio</h2>
+  <p>La Aplicación ofrece visualización orbital 3D, validación de patrones siteswap (incluidos modos <em>async</em>, <em>sync</em> y <em>multiplex</em>), biblioteca de referencia y controles de física y cámara. Determinadas funciones, estilos o paquetes pueden requerir una compra o suscripción activa.</p>
+
+  <h2>3. Suscripciones y compras dentro de la app</h2>
+  <ul>
+    <li><strong>Facturación oficial:</strong> las suscripciones y compras integradas se gestionan a través de la tienda correspondiente (como <strong>Google Play Billing</strong>). Los precios, monedas, impuestos aplicables y periodos se muestran antes de confirmar el pago.</li>
+    <li><strong>Renovación automática:</strong> salvo que se indique lo contrario, las suscripciones se renuevan automáticamente al final de cada ciclo de facturación a menos que las canceles con antelación desde tu cuenta en la tienda.</li>
+    <li><strong>Pruebas gratuitas y cambios de precio:</strong> si existiera un periodo de prueba o un ajuste de tarifa, aplicarán las condiciones informadas por la tienda y la normativa vigente.</li>
+    <li><strong>Cancelación, restauración y reembolsos:</strong> la gestión, cancelación y restauración de compras se realizan desde la configuración de tu cuenta en la tienda. Las solicitudes de reembolso se rigen por las políticas de dicha tienda y por las leyes de protección al consumidor que correspondan.</li>
+    <li><strong>Vencimiento o baja:</strong> al vencer o cancelarse una suscripción, conservarás el acceso hasta el fin del periodo pagado y luego la Aplicación volverá al estado gratuito o limitado correspondiente.</li>
+  </ul>
+
+  <h2>4. Licencia de uso y conducta permitida</h2>
+  <p>Se te otorga una licencia personal, limitada, revocable, no exclusiva e intransferible para usar la Aplicación conforme a estos Términos. No debes realizar ingeniería inversa más allá de lo permitido por ley, eludir controles de acceso o suscripción, interferir con la disponibilidad del servicio ni usar la Aplicación con fines ilícitos.</p>
+
+  <h2>5. Propiedad intelectual y biblioteca de patrones</h2>
+  <p>El diseño, código, interfaz, elementos 3D y marcas propias de la Aplicación pertenecen a su desarrollador o licenciantes. Los patrones numéricos siteswap y conceptos matemáticos de malabares son de uso abierto; los enlaces externos que pudieras abrir pertenecen a terceros y se rigen por sus propias reglas.</p>
+
+  <h2>6. Privacidad</h2>
+  <p>El tratamiento de datos, almacenamiento local y relación con la infraestructura de alojamiento se describe en nuestra <a href="privacy.html">Política de privacidad</a> (ajusta la ruta si usas otro archivo o URL).</p>
+
+  <h2>7. Disponibilidad y cambios</h2>
+  <p>La Aplicación se entrega «tal cual» y «según disponibilidad». Podemos actualizar, modificar o discontinuar funciones, parámetros de simulación o planes futuros, procurando avisar cuando haya cambios relevantes en las condiciones del servicio.</p>
+
+  <h2>8. Limitación de responsabilidad</h2>
+  <p>En la medida máxima permitida por la ley aplicable, el desarrollador no será responsable por daños indirectos, pérdida de datos locales, interrupciones de red, fallos de terceros ni por lesiones o daños derivados de practicar malabares en el mundo real a partir de las simulaciones.</p>
+
+  <h2>9. Ley aplicable y jurisdicción</h2>
+  <p>Estos Términos se interpretarán conforme a las leyes vigentes en el país de operación del desarrollador (por ejemplo, Chile), sin perjuicio de los derechos irrenunciables que te otorgue la legislación local de consumo.</p>
+</body>
+</html>
